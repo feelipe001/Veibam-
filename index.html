@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veibam Truck Center | Especialistas em Pesados</title>
+    <style>
+        /* Variáveis de Cores baseadas nas imagens */
+        :root {
+            --azul-escuro: #1a233a;
+            --azul-claro: #2c3e66;
+            --amarelo-michelin: #ffd700;
+            --branco: #ffffff;
+            --cinza-claro: #f4f4f4;
+            --texto-escuro: #333333;
+        }
+
+        /* Reset Básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--cinza-claro);
+            color: var(--texto-escuro);
+            line-height: 1.6;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-block;
+            background-color: var(--amarelo-michelin);
+            color: var(--azul-escuro);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+            text-align: center;
+        }
+        .btn:hover {
+            background-color: #ffea00;
+        }
+
+        /* Cabeçalho / Hero Section */
+        .hero {
+            background-color: var(--azul-escuro);
+            color: var(--branco);
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Seção de Serviços */
+        .services {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 2rem;
+            color: var(--azul-escuro);
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background: var(--branco);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--azul-escuro);
+        }
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--azul-escuro);
+        }
+
+        /* Seção de Produtos */
+        .products {
+            background-color: var(--azul-claro);
+            color: var(--branco);
+            padding: 60px 20px;
+        }
+        .products .grid {
+            align-items: center;
+        }
+        .product-item {
+            padding: 20px;
+            text-align: center;
+        }
+        .product-item h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--amarelo-michelin);
+        }
+
+        /* Diferencial - Vacina Contra Roubo */
+        .differential {
+            padding: 80px 20px;
+            text-align: center;
+            background-color: var(--branco);
+        }
+        .differential h2 {
+            font-size: 2.2rem;
+            color: #d32f2f; /* Vermelho para alerta/atenção */
+            margin-bottom: 20px;
+        }
+        .differential p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--azul-escuro);
+            color: var(--branco);
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        /* Botão Flutuante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        /* Responsividade Extra */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .whatsapp-float { bottom: 20px; right: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Tudo o que o seu pesado precisa para rodar com a máxima potência</h1>
+        <p>Da manutenção especializada à Vacina Contra Roubo exclusiva no Sul Fluminense. A Veibam Truck Center é a parada obrigatória para a segurança e o desempenho da sua frota.</p>
+        <a href="#contato" class="btn">Falar com um Consultor Agora</a>
+    </header>
+
+    <section class="services">
+        <h2>Seu bruto na mão de especialistas</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🛠️ Alinhamento e Balanceamento</h3>
+                <p>Evite o desgaste irregular dos pneus e garanta a estabilidade ideal na estrada. Precisão máxima para o seu pesado.</p>
+            </div>
+            <div class="card">
+                <h3>♻️ Recapagem de Primeira</h3>
+                <p>Aumente a vida útil dos seus pneus com tecnologia e segurança, reduzindo os custos operacionais da sua frota.</p>
+            </div>
+            <div class="card">
+                <h3>⚙️ Manutenção Completa</h3>
+                <p>Tudo o que o seu caminhão precisa em um só lugar. Rapidez na entrega, mecânica de confiança e diagnóstico preciso.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="grid">
+            <div class="product-item">
+                <h3>Pneus Michelin</h3>
+                <p>A melhor qualidade de pneus para o seu bruto, van ou ônibus. Durabilidade e performance superior para quem vive na estrada, garantindo o melhor custo por quilômetro.</p>
+            </div>
+            <div class="product-item">
+                <h3>Peças Multimarcas</h3>
+                <p>São milhares de peças para diversas marcas de pesados. Encontre o que você precisa com a qualidade que você exige e preços imbatíveis no mercado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="differential">
+        <h2>Proteja seu maior patrimônio: Vacina Contra Roubo</h2>
+        <p><strong>A Veibam é a única empresa no Sul Fluminense que oferece essa tranquilidade para a sua frota.</strong></p>
+        <p>A segurança que você precisa para cruzar as rodovias do Brasil. Proteja suas peças, evite prejuízos milionários e durma tranquilo sabendo que seu veículo possui o melhor sistema preventivo contra furtos.</p>
+        <a href="#contato" class="btn" style="background-color: #d32f2f; color: white;">Blindar Minha Frota Agora</a>
+    </section>
+
+    <footer id="contato">
+        <h3>Veibam Truck Center</h3>
+        <p>O parceiro do caminhoneiro e do frotista.</p>
+        <p>📍 Atendendo Barra Mansa e todo o Sul Fluminense</p>
+        <p>📞 (XX) XXXX-XXXX | ✉️ contato@veibam.com.br</p>
+        <br>
+        <p><small>&copy; 2026 Veibam Truck Center. Todos os direitos reservados.</small></p>
+    </footer>
+
+    <a href="https://wa.me/5500000000000?text=Olá!%20Vi%20o%20site%20da%20Veibam%20e%20gostaria%20de%20fazer%20um%20orçamento." class="whatsapp-float" target="_blank">
+        💬
+    </a>
+
+</body>
+</html>
